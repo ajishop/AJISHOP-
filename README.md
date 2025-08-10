@@ -1,0 +1,2 @@
+# AJISHOP-
+VPS MURAH
